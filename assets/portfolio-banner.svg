@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Abrar Jawad — Cybersecurity Portfolio</title>
+<desc id="desc">A navy and violet banner with a shield icon and the focus areas digital forensics, SOC and Linux security.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111827"/><stop offset="1" stop-color="#31205d"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#a78bfa" stroke-opacity=".11" fill="none"/></pattern></defs>
+<rect x="1" y="1" width="1198" height="298" rx="22" fill="url(#bg)" stroke="#66549a" stroke-width="2"/>
+<rect x="2" y="2" width="1196" height="296" rx="20" fill="url(#grid)"/>
+<rect x="48" y="54" width="5" height="192" rx="2.5" fill="#a78bfa"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="76" y="85" font-size="18" font-weight="bold" letter-spacing="3" fill="#c4b5fd">CYBERSECURITY PORTFOLIO</text>
+<text x="73" y="155" font-size="58" font-weight="bold" fill="#f8fafc">Abrar Jawad</text>
+<text x="76" y="197" font-size="24" fill="#e2e8f0">Computer Forensics Student · UNIRAZAK</text>
+<text x="76" y="239" font-size="21" fill="#c4b5fd">Digital Forensics  /  SOC  /  Linux Security</text>
+</g>
+<g transform="translate(935 52)" stroke-linejoin="round">
+<circle cx="91" cy="97" r="99" stroke="#a78bfa" stroke-opacity=".25" fill="none" stroke-width="2"/>
+<path d="M91 20 166 49v49c0 46-32 74-75 96-43-22-75-50-75-96V49Z" fill="#312e81" stroke="#c4b5fd" stroke-width="4"/>
+<path d="m60 104 22 22 42-49" fill="none" stroke="#c4b5fd" stroke-width="10" stroke-linecap="round"/>
+</g>
+</svg>

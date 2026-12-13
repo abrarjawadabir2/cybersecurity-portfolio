@@ -2,6 +2,8 @@
 
 # Cybersecurity Portfolio
 
+**[View my public portfolio website](https://abrarjawadabir2.github.io/cybersecurity-portfolio/)**
+
 **Abrar Jawad** · Bachelor of Information Technology (Computer Forensics), UNIRAZAK, Malaysia
 
 I am building a practical foundation in digital forensics, security operations (SOC), Linux administration and defensive security automation. This repository is a home for my learning notes, lab plans and future evidence reports.
@@ -44,6 +46,7 @@ cybersecurity-portfolio/
 ├── 03-python-log-analyzer/         # Defensive automation lab plan
 ├── assets/                        # Repository-owned graphics
 ├── docs/                          # Background and evidence standards
+├── index.html                     # Public portfolio website
 ├── README.md
 └── LICENSE
 ```
